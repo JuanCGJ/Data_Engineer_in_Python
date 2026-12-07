@@ -7,3 +7,6 @@ h5py
 sqlalchemy>=2.0
 sas7bdat
 openpyxl
+requests
+beautifulsoup4
+xlrd
